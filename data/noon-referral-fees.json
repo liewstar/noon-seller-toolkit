@@ -1,0 +1,346 @@
+{
+  "effective": "2026-09-10",
+  "checked": "2026-11-24",
+  "sources": {
+    "ae": "https://helpcenter.noon.partners/en/category/fulfilled-by-noon-fbn/fulfilled-by-noon-fbn-fees-in-uae",
+    "sa": "https://helpcenter.noon.partners/en/category/fulfilled-by-noon-fbn/fulfilled-by-noon-fbn-fees-in-ksa",
+    "outboundAe": "https://helpcenter.noon.partners/en/category/fulfilled-by-noon-fbn/how-to-calculate-the-fbn-outbound-fee-and-the-inventory-removal-fee-in-uae",
+    "calculator": "https://helpcenter.noon.partners/en/fees-revenue-calculator?tab=existing-product&country=ae"
+  },
+  "minimumFee": 1,
+  "note": "rate rules: flat = one rate; item = whole item pays the band its price falls in; portion = each part of the price pays its band (limit null = no upper limit)",
+  "categories": [
+    {
+      "id": "home",
+      "label": "家居、厨房、卫浴、床品、家装、园艺",
+      "ae": {
+        "flat": 0.15
+      },
+      "sa": {
+        "flat": 0.14
+      }
+    },
+    {
+      "id": "cleaning",
+      "label": "清洁与卫生用品",
+      "ae": {
+        "item": [
+          [
+            50,
+            0.075
+          ],
+          [
+            null,
+            0.14
+          ]
+        ]
+      },
+      "sa": {
+        "item": [
+          [
+            50,
+            0.08
+          ],
+          [
+            null,
+            0.1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "furniture",
+      "label": "家具",
+      "ae": {
+        "portion": [
+          [
+            750,
+            0.15
+          ],
+          [
+            null,
+            0.1
+          ]
+        ]
+      },
+      "sa": {
+        "portion": [
+          [
+            750,
+            0.15
+          ],
+          [
+            null,
+            0.1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fashion",
+      "label": "服装、鞋",
+      "ae": {
+        "flat": 0.27
+      },
+      "sa": {
+        "flat": 0.27
+      }
+    },
+    {
+      "id": "bags",
+      "label": "箱包（旅行箱除外）",
+      "ae": {
+        "flat": 0.25
+      },
+      "sa": {
+        "flat": 0.25
+      }
+    },
+    {
+      "id": "luggage",
+      "label": "旅行箱",
+      "ae": {
+        "flat": 0.2
+      },
+      "sa": {
+        "flat": 0.2
+      }
+    },
+    {
+      "id": "watches",
+      "label": "手表",
+      "ae": {
+        "portion": [
+          [
+            5000,
+            0.15
+          ],
+          [
+            null,
+            0.05
+          ]
+        ]
+      },
+      "sa": {
+        "portion": [
+          [
+            5000,
+            0.15
+          ],
+          [
+            null,
+            0.05
+          ]
+        ]
+      }
+    },
+    {
+      "id": "eyewear",
+      "label": "眼镜",
+      "ae": {
+        "flat": 0.15
+      },
+      "sa": {
+        "flat": 0.15
+      }
+    },
+    {
+      "id": "cosmetics",
+      "label": "彩妆",
+      "ae": {
+        "item": [
+          [
+            50,
+            0.08
+          ],
+          [
+            null,
+            0.15
+          ]
+        ]
+      },
+      "sa": {
+        "flat": 0.15
+      },
+      "note": "沙特按通用品牌（Generic）15% 计算；其他品牌为 10%。"
+    },
+    {
+      "id": "personal-care",
+      "label": "护肤、美发、个人护理",
+      "ae": {
+        "item": [
+          [
+            50,
+            0.08
+          ],
+          [
+            null,
+            0.15
+          ]
+        ]
+      },
+      "sa": {
+        "flat": 0.15
+      },
+      "note": "沙特按通用品牌（Generic）15% 计算；其他品牌售价 50 SAR 以内 9%、以上 12.5%。"
+    },
+    {
+      "id": "mobile-accessories",
+      "label": "手机配件",
+      "ae": {
+        "flat": 0.2
+      },
+      "sa": {
+        "item": [
+          [
+            50,
+            0.2
+          ],
+          [
+            null,
+            0.15
+          ]
+        ]
+      },
+      "note": "阿联酋按非头部品牌 20% 计算；头部品牌为 15%。"
+    },
+    {
+      "id": "headphones",
+      "label": "耳机",
+      "ae": {
+        "portion": [
+          [
+            250,
+            0.15
+          ],
+          [
+            null,
+            0.08
+          ]
+        ]
+      },
+      "sa": {
+        "flat": 0.2
+      }
+    },
+    {
+      "id": "wearables",
+      "label": "智能手表、手环",
+      "ae": {
+        "flat": 0.15
+      },
+      "sa": {
+        "flat": 0.15
+      }
+    },
+    {
+      "id": "small-appliances",
+      "label": "小家电",
+      "ae": {
+        "flat": 0.13
+      },
+      "sa": {
+        "flat": 0.15
+      },
+      "note": "沙特按非头部品牌 15% 计算；头部品牌为 10%，部分电器另有费率。"
+    },
+    {
+      "id": "baby",
+      "label": "母婴用品",
+      "ae": {
+        "item": [
+          [
+            50,
+            0.08
+          ],
+          [
+            null,
+            0.15
+          ]
+        ]
+      },
+      "sa": {
+        "item": [
+          [
+            50,
+            0.08
+          ],
+          [
+            null,
+            0.15
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys",
+      "label": "玩具",
+      "ae": {
+        "flat": 0.14
+      },
+      "sa": {
+        "flat": 0.14
+      }
+    },
+    {
+      "id": "pets",
+      "label": "宠物用品（宠物家具、玩具除外）",
+      "ae": {
+        "flat": 0.09
+      },
+      "sa": {
+        "flat": 0.15
+      }
+    },
+    {
+      "id": "automotive",
+      "label": "汽车用品（影音、整车、车库设备除外）",
+      "ae": {
+        "flat": 0.12
+      },
+      "sa": {
+        "flat": 0.12
+      }
+    },
+    {
+      "id": "sports",
+      "label": "运动（户外运动除外）",
+      "ae": {
+        "flat": 0.14
+      },
+      "sa": {
+        "flat": 0.14
+      }
+    },
+    {
+      "id": "outdoor",
+      "label": "户外运动",
+      "ae": {
+        "flat": 0.15
+      },
+      "sa": {
+        "flat": 0.14
+      }
+    },
+    {
+      "id": "stationery",
+      "label": "文具与办公用品",
+      "ae": {
+        "flat": 0.14
+      },
+      "sa": {
+        "flat": 0.15
+      }
+    },
+    {
+      "id": "other",
+      "label": "其他类目",
+      "ae": {
+        "flat": 0.14
+      },
+      "sa": {
+        "flat": 0.14
+      }
+    }
+  ]
+}

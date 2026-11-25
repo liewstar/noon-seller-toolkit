@@ -1,0 +1,60 @@
+{
+  "effective": "2026-09-10",
+  "tiers": [
+    {
+      "id": "small-envelope",
+      "label": "小信封件",
+      "sides": [
+        20,
+        15,
+        1
+      ],
+      "packaging": 0.02,
+      "maxWeight": 0.1
+    },
+    {
+      "id": "standard-envelope",
+      "label": "标准信封件",
+      "sides": [
+        33,
+        23,
+        2.5
+      ],
+      "packaging": 0.04,
+      "maxWeight": 0.5
+    },
+    {
+      "id": "large-envelope",
+      "label": "大信封件",
+      "sides": [
+        33,
+        23,
+        5
+      ],
+      "packaging": 0.04,
+      "maxWeight": 1
+    },
+    {
+      "id": "standard-parcel",
+      "label": "标准包裹",
+      "sides": [
+        45,
+        34,
+        26
+      ],
+      "packaging": 0.1,
+      "maxWeight": 12
+    },
+    {
+      "id": "oversize",
+      "label": "超大件",
+      "sides": [
+        130,
+        34,
+        26
+      ],
+      "packaging": 0.24,
+      "maxWeight": 30
+    }
+  ]
+}

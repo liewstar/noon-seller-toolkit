@@ -1,0 +1,8 @@
+{
+  "name": "noon-seller-toolkit",
+  "version": "1.0.0",
+  "description": "Noon UAE/KSA referral fees, FBN outbound fee and profit calculation for sellers (fee table effective 2026-09-10).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://betternoon.com/tools/noon-profit-calculator/"
+}
