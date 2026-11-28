@@ -1,0 +1,334 @@
+{
+  "license": "CC-BY-4.0",
+  "source": "https://betternoon.com/tools/noon-issue-checker/",
+  "attribution": "BetterNoon (https://betternoon.com)",
+  "updatedAt": "2026-11-28",
+  "count": 15,
+  "items": [
+    {
+      "code": "psku_active",
+      "label": "Inactive SKU",
+      "group": "offer",
+      "groupLabel": "报价与库存",
+      "selfClears": "不会",
+      "summary": "报价处于停用状态，前台不会展示购买入口。",
+      "cause": "上架时未开启“激活（Active）”，或之前手动/批量停用了该 Partner SKU 的报价。",
+      "steps": [
+        "打开 Noon 卖家后台 Catalog → Partner Catalog，搜索对应 Partner SKU。",
+        "将 Offer Status / Active 开关切换为 Active 并保存。",
+        "如果使用 ERP 上架，确认提交选项已勾选“激活报价”后重新提交，通常几分钟内变为 Live。"
+      ],
+      "keywords": [
+        "Inactive SKU",
+        "psku_active",
+        "报价停用",
+        "未激活",
+        "inactive"
+      ],
+      "guideHref": "/guides/noon-offer-issues/"
+    },
+    {
+      "code": "stock_check",
+      "label": "Stock Issues",
+      "group": "offer",
+      "groupLabel": "报价与库存",
+      "selfClears": "不会",
+      "summary": "库存为 0 或关联仓库状态不可用（You have issues with your stock or your warehouse）。",
+      "cause": "提交的库存数量为 0、未绑定有效仓库（如 NGS 中国仓或 FBP 仓），或对应仓库处于停用状态。",
+      "steps": [
+        "检查该 SKU 绑定的仓库是否处于启用状态（Settings → Warehouses）。",
+        "将对应仓库的可用库存改为大于 0 的整数并保存。",
+        "若为 FBN 商品，需等入仓单（ASN）完成收货上架后库存才会变为可售。"
+      ],
+      "keywords": [
+        "Stock Issues",
+        "stock_check",
+        "零库存",
+        "stock",
+        "warehouse",
+        "无库存"
+      ],
+      "guideHref": "/guides/noon-offer-issues/"
+    },
+    {
+      "code": "xborder_pricing_not_active",
+      "label": "Global Pricing is set to Inactive",
+      "group": "ngs",
+      "groupLabel": "NGS 跨境直发",
+      "selfClears": "不会",
+      "summary": "NGS 全球供货价未激活，商品无法在阿联酋/沙特跨境站点销售。",
+      "cause": "只创建了商品或填了美元供货价，但没有把 Global Pricing 状态设为 Active。",
+      "steps": [
+        "进入商品报价页的 Global / Cross-border Pricing 区块。",
+        "确认已填写有效的 USD 供货价，并将 Global Pricing 状态切换为 Active。",
+        "重新提交后等待 3–5 分钟刷新 Product Visibility 确认变为 Live。"
+      ],
+      "keywords": [
+        "Global Pricing is set to Inactive",
+        "xborder_pricing_not_active",
+        "全球定价未激活",
+        "ngs",
+        "global pricing"
+      ],
+      "guideHref": "/guides/noon-ngs-listing/"
+    },
+    {
+      "code": "xborder_markup_within_cap",
+      "label": "Unable to list for International Sale",
+      "group": "ngs",
+      "groupLabel": "NGS 跨境直发",
+      "selfClears": "改价或改重后可能消失",
+      "summary": "Noon 按跨境运费和成本核算后，判定该商品不适合国际销售（due to fulfilment and cost constraints）。",
+      "cause": "美元供货价过低，但重量或包装体积较大，导致 Noon 叠加跨境运费和清关成本后的前台加价比例超过上限。",
+      "steps": [
+        "核对包装长宽高和重量是否误填了外箱尺寸或把克填成了千克。",
+        "用 NGS 计费重量计算器检查体积重是否远高于实重，尽量压缩包装。",
+        "适当提高美元供货价（或改做多件装提高客单价），重新提交后观察状态变化。"
+      ],
+      "keywords": [
+        "Unable to list for International Sale",
+        "xborder_markup_within_cap",
+        "fulfilment and cost constraints",
+        "不适合跨境销售",
+        "加价超限"
+      ],
+      "guideHref": "/guides/noon-offer-issues/"
+    },
+    {
+      "code": "xborder_weight_limit_exceeded",
+      "label": "Weight Limit Exceeded",
+      "group": "ngs",
+      "groupLabel": "NGS 跨境直发",
+      "selfClears": "不会",
+      "summary": "商品实际重量或体积重超过 Noon NGS 国际运输上限。",
+      "cause": "单件重量或按长×宽×高÷5000 算出的体积重超标，或者填写重量单位出错（如把 500g 填成 500kg）。",
+      "steps": [
+        "检查重量单位是否为 kg / g，修正填错小数点的数据。",
+        "核对单件包装尺寸而非整箱尺寸。",
+        "确实属于大件重货的商品不适合 NGS 中国直发，建议改走头程备货到 FBN 或 FBP。"
+      ],
+      "keywords": [
+        "Weight Limit Exceeded",
+        "xborder_weight_limit_exceeded",
+        "超重",
+        "重量上限"
+      ],
+      "guideHref": "/tools/ngs-weight-calculator/"
+    },
+    {
+      "code": "xborder_hs_code_not_provided",
+      "label": "HS Code Not Provided",
+      "group": "ngs",
+      "groupLabel": "NGS 跨境直发",
+      "selfClears": "不会",
+      "summary": "缺少跨境清关必填的 HS 海关编码。",
+      "cause": "NGS 商品未填写 HS Code 字段，或只填在描述里而未写入海关编码属性。",
+      "steps": [
+        "根据商品用途（与所选 Noon 末级类目保持一致）查出对应 12 位目的国 HS 编码。",
+        "在商品的 Cross-border / Logistics 信息中填入 12 位数字 HS 编码并保存。"
+      ],
+      "keywords": [
+        "HS Code Not Provided",
+        "xborder_hs_code_not_provided",
+        "缺少HS编码",
+        "海关编码"
+      ],
+      "guideHref": "/guides/noon-hs-code/"
+    },
+    {
+      "code": "xborder_hs_code_unregistered",
+      "label": "HS Code Unregistered",
+      "group": "ngs",
+      "groupLabel": "NGS 跨境直发",
+      "selfClears": "不会",
+      "summary": "填写的 HS 编码不在 Noon 认可的目的国税则表内。",
+      "cause": "填写了中国 10 位出口编码、6 位短编码，或迪拜/沙特海关税则中已停用的旧 12 位编码。",
+      "steps": [
+        "确认编码为纯 12 位数字（无空格、无小数点），且来自迪拜/GCC 最新税则。",
+        "核对商品用途是否匹配该 HS 编码，更换有效编码后重新提交。"
+      ],
+      "keywords": [
+        "HS Code Unregistered",
+        "xborder_hs_code_unregistered",
+        "HS编码无效",
+        "不认可海关编码"
+      ],
+      "guideHref": "/guides/noon-hs-code/"
+    },
+    {
+      "code": "product_active",
+      "label": "Content Issues",
+      "group": "content",
+      "groupLabel": "内容与审核",
+      "selfClears": "审核通过后消失",
+      "summary": "商品图文内容正在平台审核中，或被内容审核驳回。",
+      "cause": "新创建的商品默认会进入 QC 内容审核队列；如果长时间不消失，通常是主图含水印/中文、类目错放、属性缺失或含违禁词。",
+      "steps": [
+        "刚上架的新品先等待平台内容审核完成，不必反复重复提交。",
+        "若超过 48 小时仍在审核或显示 Rejected，在后台点开具体 QC 驳回原因。",
+        "重点排查：主图是否白底无水印/无中文、尺寸是否达标、标题是否含促销词或竞品品牌词、必填属性是否完整。"
+      ],
+      "keywords": [
+        "Content Issues",
+        "product_active",
+        "内容审核",
+        "QC",
+        "图片审核",
+        "rejected"
+      ],
+      "guideHref": "/guides/noon-image-requirements/"
+    },
+    {
+      "code": "offer_gated",
+      "label": "Offer Gated",
+      "group": "offer",
+      "groupLabel": "报价与库存",
+      "selfClears": "不会",
+      "summary": "类目或品牌受限，当前店铺尚未获得销售许可。",
+      "cause": "上架或跟卖了需要品牌授权书（Brand Authorization）或类目白名单的商品。",
+      "steps": [
+        "在 Noon 卖家后台查看具体受限的是品牌还是类目。",
+        "自有或代理品牌提交品牌授权书/商标证申请解锁；无授权商品不要强行跟卖，避免触发侵权处罚。",
+        "非品牌类标品确认类目是否允许使用 Generic 通用品牌。"
+      ],
+      "keywords": [
+        "Offer Gated",
+        "offer_gated",
+        "类目受限",
+        "品牌受限",
+        "gated",
+        "权限"
+      ],
+      "guideHref": "/guides/noon-follow-sell/"
+    },
+    {
+      "code": "no_offer",
+      "label": "No Offer Created",
+      "group": "offer",
+      "groupLabel": "报价与库存",
+      "selfClears": "不会",
+      "summary": "当前站点还没有为该商品创建报价。",
+      "cause": "只完成了商品内容（Catalog）建档，或者只在阿联酋建了报价、尚未在沙特建报价。",
+      "steps": [
+        "如果计划在该站点销售，补充对应站点的售价、库存、备货时间并激活报价。",
+        "如果不打算在该站点销售，可忽略该站点的提示。"
+      ],
+      "keywords": [
+        "No Offer Created",
+        "no_offer",
+        "没有报价",
+        "未创建报价"
+      ],
+      "guideHref": "/guides/noon-listing-process/"
+    },
+    {
+      "code": "price_in_min_max_range",
+      "label": "Price Out of Range",
+      "group": "offer",
+      "groupLabel": "报价与库存",
+      "selfClears": "不会",
+      "summary": "售价或促销价超出 Noon 允许的合理价格区间。",
+      "cause": "误把人民币当成 AED/SAR 填写、促销价高于原价，或标价远高于/低于同类目或同 N 码历史价格阈值。",
+      "steps": [
+        "核对币种（阿联酋 AED、沙特 SAR、NGS 供货价 USD），避免币种填错。",
+        "检查 Sale Price（促销价）是否严格低于 Price（原价），以及是否触发最低/最高价校验。"
+      ],
+      "keywords": [
+        "price_in_min_max_range",
+        "Price Out of Range",
+        "价格超限",
+        "价格区间",
+        "sale price"
+      ],
+      "guideHref": "/tools/noon-profit-calculator/"
+    },
+    {
+      "code": "valid_warranty",
+      "label": "Invalid Warranty",
+      "group": "content",
+      "groupLabel": "内容与审核",
+      "selfClears": "不会",
+      "summary": "保修期（Warranty）设置不符合该类目或当地法规要求。",
+      "cause": "家电、数码电子等类目在阿联酋/沙特通常要求填写合规保修期限，留空或填法不符会拦截上线。",
+      "steps": [
+        "检查商品所属类目对保修的最低要求（如电子类常见 1 年/2 年质保）。",
+        "在报价或内容页补全合规的 Warranty 值后重新提交。"
+      ],
+      "keywords": [
+        "valid_warranty",
+        "Invalid Warranty",
+        "质保",
+        "保修",
+        "warranty"
+      ],
+      "guideHref": "/guides/noon-offer-issues/"
+    },
+    {
+      "code": "fbn_no_slot_available",
+      "label": "No Appointment Slots Available",
+      "group": "fbn",
+      "groupLabel": "FBN 入仓与约仓",
+      "selfClears": "不会",
+      "summary": "FBN 入仓单（ASN）封单后，目标仓库近期没有可预约的送仓时段。",
+      "cause": "沙特（如 RUH01S、JED01）和阿联酋旺季仓位紧张，仓库按批次释放名额且很快被抢空。",
+      "steps": [
+        "先确认 ASN 已处于封存（Sealed）状态且库容检查通过。",
+        "扩大可接受的日期范围与备选仓库优先级；避免反复手动刷新漏掉夜间或清晨放号。",
+        "可使用 BetterNoon FBN 云端抢仓按设定间隔自动检查空位并预约。"
+      ],
+      "keywords": [
+        "No Appointment Slots Available",
+        "fbn_no_slot_available",
+        "约不到仓",
+        "没时段",
+        "ASN",
+        "抢仓"
+      ],
+      "guideHref": "/guides/noon-asn-booking/"
+    },
+    {
+      "code": "fbn_storage_limit_exceeded",
+      "label": "Storage Limit / Capacity Exceeded",
+      "group": "fbn",
+      "groupLabel": "FBN 入仓与约仓",
+      "selfClears": "不会",
+      "summary": "入仓单数量超过店铺当前可用的 FBN 库容上限。",
+      "cause": "新店或动销较低的店铺初始库容较小，单个 ASN 申报件数超过剩余可用库容。",
+      "steps": [
+        "核对本次入仓单总件数是否超过后台显示的剩余可用库容（Available Capacity）。",
+        "减少低动销 SKU 的发货数量，或在 Noon 卖家后台提交额外库容申请（Request Additional Capacity）后再封单。"
+      ],
+      "keywords": [
+        "Storage Limit",
+        "Capacity Exceeded",
+        "库容不足",
+        "库容上限",
+        "fbn",
+        "asn"
+      ],
+      "guideHref": "/guides/noon-fbn-guide/"
+    },
+    {
+      "code": "nis_invalid_image_url",
+      "label": "NIS Image URL / Resolution Error",
+      "group": "nis",
+      "groupLabel": "NIS 批量表格上传",
+      "selfClears": "不会",
+      "summary": "NIS 批量表格里的图片链接无法抓取，或图片尺寸/格式不符合 Noon 要求。",
+      "cause": "使用了带防盗链的图片链接（如直接填 1688 原始链接）、链接需要登录访问，或图片分辨率/白底不合规范。",
+      "steps": [
+        "确保图片链接为公网 HTTPS 直链，无防盗链且返回 200 状态码。",
+        "先用 Noon 图片合规预检工具检查分辨率、宽高比和文件大小，不合规的图处理后再填表。"
+      ],
+      "keywords": [
+        "NIS",
+        "Image URL",
+        "Resolution Error",
+        "图片链接",
+        "批量表格",
+        "下载失败"
+      ],
+      "guideHref": "/tools/noon-image-checker/"
+    }
+  ]
+}

@@ -1,8 +1,11 @@
 {
   "name": "noon-seller-toolkit",
-  "version": "1.0.0",
-  "description": "Noon UAE/KSA referral fees, FBN outbound fee and profit calculation for sellers (fee table effective 2026-09-10).",
+  "version": "0.2.0",
   "type": "module",
+  "description": "Open CC-BY 4.0 datasets, fee calculator and MCP server for Noon (UAE & KSA) sellers by BetterNoon",
+  "homepage": "https://betternoon.com",
   "license": "MIT",
-  "homepage": "https://betternoon.com/tools/noon-profit-calculator/"
+  "bin": {
+    "noon-seller-mcp": "./mcp/server.mjs"
+  }
 }

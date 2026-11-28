@@ -1,7 +1,7 @@
 /**
  * Noon FBN fees for the UAE and Saudi stores, transcribed from the Noon Seller Help Center
- * (referral fees from 10 Sep 2026, FBN outbound fees from 10 Sep 2026). Used by the BetterNoon profit calculator (https://betternoon.com/tools/noon-profit-calculator/),
- * so this repo and the calculator always show the same numbers. Plain TypeScript without imports, so Node.js 22.18+ can run it directly.
+ * (referral fees from 10 Sep 2026, FBN outbound fees from 10 Sep 2026). Used by the profit calculator and the fees guide,
+ * so both always show the same numbers. Plain TypeScript without imports: the unit tests load it directly in Node.
  */
 export type Market = 'ae' | 'sa';
 export const FEES_EFFECTIVE = '2026-09-10';
